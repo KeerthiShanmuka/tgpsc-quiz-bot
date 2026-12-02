@@ -129,7 +129,13 @@
     "TG0297",
     "TG0440",
     "TG0583",
-    "TG0726"
+    "TG0726",
+    "TG0869",
+    "TG1013",
+    "TG1156",
+    "TG1293",
+    "TG1435",
+    "TG1578"
   ],
   "history": [
     {
@@ -1171,6 +1177,54 @@
       "telegram_message_id": 3827,
       "poll_id": "6089115220192527206",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG0869",
+      "subject": "Indian Economy",
+      "publication_date": "2026-12-02T18:37:24.277220+05:30",
+      "telegram_message_id": 3830,
+      "poll_id": "6088906416062464945",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1013",
+      "subject": "General Science",
+      "publication_date": "2026-12-02T18:37:27.677126+05:30",
+      "telegram_message_id": 3831,
+      "poll_id": "6088906416062464946",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1156",
+      "subject": "Biology",
+      "publication_date": "2026-12-02T18:37:31.131960+05:30",
+      "telegram_message_id": 3832,
+      "poll_id": "6088906416062464947",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1293",
+      "subject": "Physics",
+      "publication_date": "2026-12-02T18:37:34.679311+05:30",
+      "telegram_message_id": 3833,
+      "poll_id": "6088906416062464948",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1435",
+      "subject": "Chemistry",
+      "publication_date": "2026-12-02T18:37:38.375314+05:30",
+      "telegram_message_id": 3834,
+      "poll_id": "6088906416062464949",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1578",
+      "subject": "Current Affairs",
+      "publication_date": "2026-12-02T18:37:42.043980+05:30",
+      "telegram_message_id": 3835,
+      "poll_id": "6088906416062464950",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -1271,7 +1325,8 @@
       "TG0865",
       "TG0866",
       "TG0867",
-      "TG0868"
+      "TG0868",
+      "TG0869"
     ],
     "General Science": [
       "TG1002",
@@ -1284,7 +1339,8 @@
       "TG1009",
       "TG1010",
       "TG1011",
-      "TG1012"
+      "TG1012",
+      "TG1013"
     ],
     "Biology": [
       "TG1145",
@@ -1297,26 +1353,30 @@
       "TG1152",
       "TG1153",
       "TG1154",
-      "TG1155"
+      "TG1155",
+      "TG1156"
     ],
     "Physics": [
       "TG1288",
       "TG1289",
       "TG1290",
       "TG1291",
-      "TG1292"
+      "TG1292",
+      "TG1293"
     ],
     "Chemistry": [
       "TG1431",
       "TG1432",
       "TG1433",
-      "TG1434"
+      "TG1434",
+      "TG1435"
     ],
     "Current Affairs": [
       "TG1574",
       "TG1575",
       "TG1576",
-      "TG1577"
+      "TG1577",
+      "TG1578"
     ],
     "Telangana Culture": [
       "TG1717",
@@ -1333,5 +1393,5 @@
       "TG1864"
     ]
   },
-  "last_updated": "2026-12-02T12:47:22.768700+05:30"
+  "last_updated": "2026-12-02T18:37:42.043980+05:30"
 }
