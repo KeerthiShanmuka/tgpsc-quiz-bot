@@ -148,7 +148,10 @@
     "TG1014",
     "TG1157",
     "TG1294",
-    "TG1436"
+    "TG1436",
+    "TG1579",
+    "TG1722",
+    "TG1866"
   ],
   "history": [
     {
@@ -1342,6 +1345,30 @@
       "telegram_message_id": 3877,
       "poll_id": "6091158215876150206",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG1579",
+      "subject": "Current Affairs",
+      "publication_date": "2026-12-03T22:49:36.253304+05:30",
+      "telegram_message_id": 3878,
+      "poll_id": "6091158215876150215",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1722",
+      "subject": "Telangana Culture",
+      "publication_date": "2026-12-03T22:49:39.686482+05:30",
+      "telegram_message_id": 3879,
+      "poll_id": "6091158215876150216",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1866",
+      "subject": "Telangana Government Schemes",
+      "publication_date": "2026-12-03T22:49:43.184319+05:30",
+      "telegram_message_id": 3880,
+      "poll_id": "6091158215876150217",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -1504,14 +1531,16 @@
       "TG1575",
       "TG1576",
       "TG1577",
-      "TG1578"
+      "TG1578",
+      "TG1579"
     ],
     "Telangana Culture": [
       "TG1717",
       "TG1718",
       "TG1719",
       "TG1720",
-      "TG1721"
+      "TG1721",
+      "TG1722"
     ],
     "Telangana Government Schemes": [
       "TG1859",
@@ -1520,8 +1549,9 @@
       "TG1862",
       "TG1863",
       "TG1864",
-      "TG1865"
+      "TG1865",
+      "TG1866"
     ]
   },
-  "last_updated": "2026-12-03T17:33:55.364331+05:30"
+  "last_updated": "2026-12-03T22:49:43.184319+05:30"
 }
