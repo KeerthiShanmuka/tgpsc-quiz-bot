@@ -207,7 +207,13 @@
     "TG0161",
     "TG0303",
     "TG0446",
-    "TG0589"
+    "TG0589",
+    "TG0732",
+    "TG0875",
+    "TG1019",
+    "TG1162",
+    "TG1298",
+    "TG1440"
   ],
   "history": [
     {
@@ -1873,6 +1879,54 @@
       "telegram_message_id": 3947,
       "poll_id": "6107306786102971369",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG0732",
+      "subject": "Indian Geography",
+      "publication_date": "2026-12-08T17:25:35.364659+05:30",
+      "telegram_message_id": 3948,
+      "poll_id": "6107306786102971398",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0875",
+      "subject": "Indian Economy",
+      "publication_date": "2026-12-08T17:25:38.735801+05:30",
+      "telegram_message_id": 3949,
+      "poll_id": "6107306786102971399",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1019",
+      "subject": "General Science",
+      "publication_date": "2026-12-08T17:25:42.054817+05:30",
+      "telegram_message_id": 3950,
+      "poll_id": "6107306786102971400",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1162",
+      "subject": "Biology",
+      "publication_date": "2026-12-08T17:25:45.390504+05:30",
+      "telegram_message_id": 3951,
+      "poll_id": "6107306786102971401",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1298",
+      "subject": "Physics",
+      "publication_date": "2026-12-08T17:25:48.702132+05:30",
+      "telegram_message_id": 3952,
+      "poll_id": "6107306786102971402",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1440",
+      "subject": "Chemistry",
+      "publication_date": "2026-12-08T17:25:52.005409+05:30",
+      "telegram_message_id": 3953,
+      "poll_id": "6107306786102971403",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -1996,7 +2050,8 @@
       "TG0728",
       "TG0729",
       "TG0730",
-      "TG0731"
+      "TG0731",
+      "TG0732"
     ],
     "Indian Economy": [
       "TG0859",
@@ -2014,7 +2069,8 @@
       "TG0871",
       "TG0872",
       "TG0873",
-      "TG0874"
+      "TG0874",
+      "TG0875"
     ],
     "General Science": [
       "TG1002",
@@ -2033,7 +2089,8 @@
       "TG1015",
       "TG1016",
       "TG1017",
-      "TG1018"
+      "TG1018",
+      "TG1019"
     ],
     "Biology": [
       "TG1145",
@@ -2052,7 +2109,8 @@
       "TG1158",
       "TG1159",
       "TG1160",
-      "TG1161"
+      "TG1161",
+      "TG1162"
     ],
     "Physics": [
       "TG1288",
@@ -2064,7 +2122,8 @@
       "TG1294",
       "TG1295",
       "TG1296",
-      "TG1297"
+      "TG1297",
+      "TG1298"
     ],
     "Chemistry": [
       "TG1431",
@@ -2075,7 +2134,8 @@
       "TG1436",
       "TG1437",
       "TG1438",
-      "TG1439"
+      "TG1439",
+      "TG1440"
     ],
     "Current Affairs": [
       "TG1574",
@@ -2113,5 +2173,5 @@
       "TG1869"
     ]
   },
-  "last_updated": "2026-12-08T11:11:55.212294+05:30"
+  "last_updated": "2026-12-08T17:25:52.005409+05:30"
 }
