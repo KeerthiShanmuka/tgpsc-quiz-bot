@@ -228,7 +228,9 @@
     "TG1583",
     "TG0027",
     "TG0163",
-    "TG0305"
+    "TG0305",
+    "TG0448",
+    "TG0591"
   ],
   "history": [
     {
@@ -2062,6 +2064,22 @@
       "telegram_message_id": 3982,
       "poll_id": "6111700941373702757",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG0448",
+      "subject": "Indian Polity",
+      "publication_date": "2026-12-10T11:13:33.193069+05:30",
+      "telegram_message_id": 3984,
+      "poll_id": "6111700941373702763",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0591",
+      "subject": "Indian History",
+      "publication_date": "2026-12-10T11:13:36.528204+05:30",
+      "telegram_message_id": 3985,
+      "poll_id": "6111700941373702764",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -2155,7 +2173,8 @@
       "TG0444",
       "TG0445",
       "TG0446",
-      "TG0447"
+      "TG0447",
+      "TG0448"
     ],
     "Indian History": [
       "TG0573",
@@ -2175,7 +2194,8 @@
       "TG0587",
       "TG0588",
       "TG0589",
-      "TG0590"
+      "TG0590",
+      "TG0591"
     ],
     "Indian Geography": [
       "TG0716",
@@ -2323,5 +2343,5 @@
       "TG1869"
     ]
   },
-  "last_updated": "2026-12-10T09:49:21.938186+05:30"
+  "last_updated": "2026-12-10T11:13:36.528204+05:30"
 }
