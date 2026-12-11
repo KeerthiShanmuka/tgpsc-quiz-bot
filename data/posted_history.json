@@ -238,7 +238,8 @@
     "TG0449",
     "TG0592",
     "TG0735",
-    "TG0877"
+    "TG0877",
+    "TG1021"
   ],
   "history": [
     {
@@ -2152,6 +2153,14 @@
       "telegram_message_id": 4008,
       "poll_id": "6113952741187387954",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG1021",
+      "subject": "General Science",
+      "publication_date": "2026-12-11T14:02:59.291976+05:30",
+      "telegram_message_id": 4009,
+      "poll_id": "6113952741187387956",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -2336,7 +2345,8 @@
       "TG1017",
       "TG1018",
       "TG1019",
-      "TG1020"
+      "TG1020",
+      "TG1021"
     ],
     "Biology": [
       "TG1145",
@@ -2423,5 +2433,5 @@
       "TG1869"
     ]
   },
-  "last_updated": "2026-12-11T13:08:29.601507+05:30"
+  "last_updated": "2026-12-11T14:02:59.291976+05:30"
 }
