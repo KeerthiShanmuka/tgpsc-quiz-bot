@@ -231,7 +231,9 @@
     "TG0305",
     "TG0448",
     "TG0591",
-    "TG0734"
+    "TG0734",
+    "TG0028",
+    "TG0164"
   ],
   "history": [
     {
@@ -2089,6 +2091,22 @@
       "telegram_message_id": 3986,
       "poll_id": "6111700941373702765",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG0028",
+      "subject": "Telangana History",
+      "publication_date": "2026-12-11T08:24:46.772439+05:30",
+      "telegram_message_id": 4000,
+      "poll_id": "6113952741187387939",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0164",
+      "subject": "Telangana Movement",
+      "publication_date": "2026-12-11T08:24:50.151956+05:30",
+      "telegram_message_id": 4001,
+      "poll_id": "6113952741187387940",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -2119,7 +2137,8 @@
       "TG0024",
       "TG0025",
       "TG0026",
-      "TG0027"
+      "TG0027",
+      "TG0028"
     ],
     "Telangana Movement": [
       "TG0144",
@@ -2141,7 +2160,8 @@
       "TG0160",
       "TG0161",
       "TG0162",
-      "TG0163"
+      "TG0163",
+      "TG0164"
     ],
     "Telangana Geography": [
       "TG0287",
@@ -2353,5 +2373,5 @@
       "TG1869"
     ]
   },
-  "last_updated": "2026-12-10T12:23:31.189491+05:30"
+  "last_updated": "2026-12-11T08:24:50.151956+05:30"
 }
