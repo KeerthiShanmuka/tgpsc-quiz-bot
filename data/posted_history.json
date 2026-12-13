@@ -260,7 +260,11 @@
     "TG1585",
     "TG1727",
     "TG1871",
-    "TG0030"
+    "TG0030",
+    "TG0166",
+    "TG0308",
+    "TG0451",
+    "TG0594"
   ],
   "history": [
     {
@@ -2350,6 +2354,38 @@
       "telegram_message_id": 4034,
       "poll_id": "6120824109040404614",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG0166",
+      "subject": "Telangana Movement",
+      "publication_date": "2026-12-13T11:29:01.058427+05:30",
+      "telegram_message_id": 4035,
+      "poll_id": "6120824109040404622",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0308",
+      "subject": "Telangana Geography",
+      "publication_date": "2026-12-13T11:29:04.516038+05:30",
+      "telegram_message_id": 4036,
+      "poll_id": "6120824109040404623",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0451",
+      "subject": "Indian Polity",
+      "publication_date": "2026-12-13T11:29:07.967273+05:30",
+      "telegram_message_id": 4037,
+      "poll_id": "6120824109040404624",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0594",
+      "subject": "Indian History",
+      "publication_date": "2026-12-13T11:29:11.451690+05:30",
+      "telegram_message_id": 4038,
+      "poll_id": "6120824109040404625",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -2407,7 +2443,8 @@
       "TG0162",
       "TG0163",
       "TG0164",
-      "TG0165"
+      "TG0165",
+      "TG0166"
     ],
     "Telangana Geography": [
       "TG0287",
@@ -2430,7 +2467,8 @@
       "TG0304",
       "TG0305",
       "TG0306",
-      "TG0307"
+      "TG0307",
+      "TG0308"
     ],
     "Indian Polity": [
       "TG0430",
@@ -2453,7 +2491,8 @@
       "TG0447",
       "TG0448",
       "TG0449",
-      "TG0450"
+      "TG0450",
+      "TG0451"
     ],
     "Indian History": [
       "TG0573",
@@ -2476,7 +2515,8 @@
       "TG0590",
       "TG0591",
       "TG0592",
-      "TG0593"
+      "TG0593",
+      "TG0594"
     ],
     "Indian Geography": [
       "TG0716",
@@ -2643,5 +2683,5 @@
       "TG1871"
     ]
   },
-  "last_updated": "2026-12-13T07:05:09.170837+05:30"
+  "last_updated": "2026-12-13T11:29:11.451690+05:30"
 }
