@@ -278,7 +278,8 @@
     "TG0167",
     "TG0309",
     "TG0452",
-    "TG0595"
+    "TG0595",
+    "TG0738"
   ],
   "history": [
     {
@@ -2512,6 +2513,14 @@
       "telegram_message_id": 4052,
       "poll_id": "6123075908854089116",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG0738",
+      "subject": "Indian Geography",
+      "publication_date": "2026-12-14T12:33:40.919834+05:30",
+      "telegram_message_id": 4053,
+      "poll_id": "6125327708667774025",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -2671,7 +2680,8 @@
       "TG0734",
       "TG0735",
       "TG0736",
-      "TG0737"
+      "TG0737",
+      "TG0738"
     ],
     "Indian Economy": [
       "TG0859",
@@ -2823,5 +2833,5 @@
       "TG1872"
     ]
   },
-  "last_updated": "2026-12-14T11:12:02.574680+05:30"
+  "last_updated": "2026-12-14T12:33:40.919834+05:30"
 }
