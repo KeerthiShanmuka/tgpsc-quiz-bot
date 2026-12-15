@@ -298,7 +298,8 @@
     "TG1025",
     "TG1168",
     "TG1304",
-    "TG1446"
+    "TG1446",
+    "TG1588"
   ],
   "history": [
     {
@@ -2692,6 +2693,14 @@
       "telegram_message_id": 4078,
       "poll_id": "6127371632064332912",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG1588",
+      "subject": "Current Affairs",
+      "publication_date": "2026-12-15T18:49:07.989653+05:30",
+      "telegram_message_id": 4079,
+      "poll_id": "6127371632064332917",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -2988,7 +2997,8 @@
       "TG1584",
       "TG1585",
       "TG1586",
-      "TG1587"
+      "TG1587",
+      "TG1588"
     ],
     "Telangana Culture": [
       "TG1717",
@@ -3023,5 +3033,5 @@
       "TG1873"
     ]
   },
-  "last_updated": "2026-12-15T17:32:05.593390+05:30"
+  "last_updated": "2026-12-15T18:49:07.989653+05:30"
 }
