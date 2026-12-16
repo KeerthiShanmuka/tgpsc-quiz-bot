@@ -306,7 +306,12 @@
     "TG0454",
     "TG0597",
     "TG0740",
-    "TG0882"
+    "TG0882",
+    "TG1026",
+    "TG1169",
+    "TG1305",
+    "TG1447",
+    "TG1589"
   ],
   "history": [
     {
@@ -2764,6 +2769,46 @@
       "telegram_message_id": 4094,
       "poll_id": "6129571578737853743",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG1026",
+      "subject": "General Science",
+      "publication_date": "2026-12-16T18:03:19.926813+05:30",
+      "telegram_message_id": 4096,
+      "poll_id": "6129571578737853772",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1169",
+      "subject": "Biology",
+      "publication_date": "2026-12-16T18:03:23.362664+05:30",
+      "telegram_message_id": 4097,
+      "poll_id": "6129571578737853773",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1305",
+      "subject": "Physics",
+      "publication_date": "2026-12-16T18:03:26.754040+05:30",
+      "telegram_message_id": 4098,
+      "poll_id": "6129571578737853774",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1447",
+      "subject": "Chemistry",
+      "publication_date": "2026-12-16T18:03:30.318448+05:30",
+      "telegram_message_id": 4099,
+      "poll_id": "6129571578737853775",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1589",
+      "subject": "Current Affairs",
+      "publication_date": "2026-12-16T18:03:33.702926+05:30",
+      "telegram_message_id": 4100,
+      "poll_id": "6129571578737853776",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -2988,7 +3033,8 @@
       "TG1022",
       "TG1023",
       "TG1024",
-      "TG1025"
+      "TG1025",
+      "TG1026"
     ],
     "Biology": [
       "TG1145",
@@ -3014,7 +3060,8 @@
       "TG1165",
       "TG1166",
       "TG1167",
-      "TG1168"
+      "TG1168",
+      "TG1169"
     ],
     "Physics": [
       "TG1288",
@@ -3033,7 +3080,8 @@
       "TG1301",
       "TG1302",
       "TG1303",
-      "TG1304"
+      "TG1304",
+      "TG1305"
     ],
     "Chemistry": [
       "TG1431",
@@ -3051,7 +3099,8 @@
       "TG1443",
       "TG1444",
       "TG1445",
-      "TG1446"
+      "TG1446",
+      "TG1447"
     ],
     "Current Affairs": [
       "TG1574",
@@ -3068,7 +3117,8 @@
       "TG1585",
       "TG1586",
       "TG1587",
-      "TG1588"
+      "TG1588",
+      "TG1589"
     ],
     "Telangana Culture": [
       "TG1717",
@@ -3103,5 +3153,5 @@
       "TG1873"
     ]
   },
-  "last_updated": "2026-12-16T12:53:40.032931+05:30"
+  "last_updated": "2026-12-16T18:03:33.702926+05:30"
 }
