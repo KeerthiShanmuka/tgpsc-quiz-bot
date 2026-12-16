@@ -299,7 +299,11 @@
     "TG1168",
     "TG1304",
     "TG1446",
-    "TG1588"
+    "TG1588",
+    "TG0033",
+    "TG0169",
+    "TG0311",
+    "TG0454"
   ],
   "history": [
     {
@@ -2701,6 +2705,38 @@
       "telegram_message_id": 4079,
       "poll_id": "6127371632064332917",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG0033",
+      "subject": "Telangana History",
+      "publication_date": "2026-12-16T10:02:42.631724+05:30",
+      "telegram_message_id": 4080,
+      "poll_id": "6129571578737853617",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0169",
+      "subject": "Telangana Movement",
+      "publication_date": "2026-12-16T10:02:46.018116+05:30",
+      "telegram_message_id": 4081,
+      "poll_id": "6129571578737853618",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0311",
+      "subject": "Telangana Geography",
+      "publication_date": "2026-12-16T10:02:49.385190+05:30",
+      "telegram_message_id": 4082,
+      "poll_id": "6129571578737853619",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0454",
+      "subject": "Indian Polity",
+      "publication_date": "2026-12-16T10:02:52.740078+05:30",
+      "telegram_message_id": 4083,
+      "poll_id": "6129571578737853620",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -2736,7 +2772,8 @@
       "TG0029",
       "TG0030",
       "TG0031",
-      "TG0032"
+      "TG0032",
+      "TG0033"
     ],
     "Telangana Movement": [
       "TG0144",
@@ -2763,7 +2800,8 @@
       "TG0165",
       "TG0166",
       "TG0167",
-      "TG0168"
+      "TG0168",
+      "TG0169"
     ],
     "Telangana Geography": [
       "TG0287",
@@ -2789,7 +2827,8 @@
       "TG0307",
       "TG0308",
       "TG0309",
-      "TG0310"
+      "TG0310",
+      "TG0311"
     ],
     "Indian Polity": [
       "TG0430",
@@ -2815,7 +2854,8 @@
       "TG0450",
       "TG0451",
       "TG0452",
-      "TG0453"
+      "TG0453",
+      "TG0454"
     ],
     "Indian History": [
       "TG0573",
@@ -3033,5 +3073,5 @@
       "TG1873"
     ]
   },
-  "last_updated": "2026-12-15T18:49:07.989653+05:30"
+  "last_updated": "2026-12-16T10:02:52.740078+05:30"
 }
