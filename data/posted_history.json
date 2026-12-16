@@ -303,7 +303,10 @@
     "TG0033",
     "TG0169",
     "TG0311",
-    "TG0454"
+    "TG0454",
+    "TG0597",
+    "TG0740",
+    "TG0882"
   ],
   "history": [
     {
@@ -2737,6 +2740,30 @@
       "telegram_message_id": 4083,
       "poll_id": "6129571578737853620",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG0597",
+      "subject": "Indian History",
+      "publication_date": "2026-12-16T12:53:33.340698+05:30",
+      "telegram_message_id": 4092,
+      "poll_id": "6129571578737853741",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0740",
+      "subject": "Indian Geography",
+      "publication_date": "2026-12-16T12:53:36.652983+05:30",
+      "telegram_message_id": 4093,
+      "poll_id": "6129571578737853742",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0882",
+      "subject": "Indian Economy",
+      "publication_date": "2026-12-16T12:53:40.032931+05:30",
+      "telegram_message_id": 4094,
+      "poll_id": "6129571578737853743",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -2881,7 +2908,8 @@
       "TG0593",
       "TG0594",
       "TG0595",
-      "TG0596"
+      "TG0596",
+      "TG0597"
     ],
     "Indian Geography": [
       "TG0716",
@@ -2907,7 +2935,8 @@
       "TG0736",
       "TG0737",
       "TG0738",
-      "TG0739"
+      "TG0739",
+      "TG0740"
     ],
     "Indian Economy": [
       "TG0859",
@@ -2932,7 +2961,8 @@
       "TG0878",
       "TG0879",
       "TG0880",
-      "TG0881"
+      "TG0881",
+      "TG0882"
     ],
     "General Science": [
       "TG1002",
@@ -3073,5 +3103,5 @@
       "TG1873"
     ]
   },
-  "last_updated": "2026-12-16T10:02:52.740078+05:30"
+  "last_updated": "2026-12-16T12:53:40.032931+05:30"
 }
