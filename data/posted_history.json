@@ -352,7 +352,8 @@
     "TG1308",
     "TG1450",
     "TG1592",
-    "TG1732"
+    "TG1732",
+    "TG1876"
   ],
   "history": [
     {
@@ -3178,6 +3179,14 @@
       "telegram_message_id": 4144,
       "poll_id": "6140702257068377042",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG1876",
+      "subject": "Telangana Government Schemes",
+      "publication_date": "2026-12-19T20:41:23.715901+05:30",
+      "telegram_message_id": 4145,
+      "poll_id": "6140702257068377059",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -3560,8 +3569,9 @@
       "TG1872",
       "TG1873",
       "TG1874",
-      "TG1875"
+      "TG1875",
+      "TG1876"
     ]
   },
-  "last_updated": "2026-12-19T18:53:50.228553+05:30"
+  "last_updated": "2026-12-19T20:41:23.715901+05:30"
 }
