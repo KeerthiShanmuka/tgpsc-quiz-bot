@@ -481,7 +481,13 @@
     "TG0610",
     "TG0753",
     "TG0895",
-    "TG1039"
+    "TG1039",
+    "TG1181",
+    "TG1317",
+    "TG1459",
+    "TG1601",
+    "TG1741",
+    "TG1885"
   ],
   "history": [
     {
@@ -4339,6 +4345,54 @@
       "telegram_message_id": 4305,
       "poll_id": "6167826148068689797",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG1181",
+      "subject": "Biology",
+      "publication_date": "2026-12-29T22:54:26.430648+05:30",
+      "telegram_message_id": 4306,
+      "poll_id": "6167826148068689825",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1317",
+      "subject": "Physics",
+      "publication_date": "2026-12-29T22:54:29.802617+05:30",
+      "telegram_message_id": 4307,
+      "poll_id": "6167826148068689826",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1459",
+      "subject": "Chemistry",
+      "publication_date": "2026-12-29T22:54:33.431961+05:30",
+      "telegram_message_id": 4308,
+      "poll_id": "6167826148068689827",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1601",
+      "subject": "Current Affairs",
+      "publication_date": "2026-12-29T22:54:36.784297+05:30",
+      "telegram_message_id": 4309,
+      "poll_id": "6167826148068689828",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1741",
+      "subject": "Telangana Culture",
+      "publication_date": "2026-12-29T22:54:40.184596+05:30",
+      "telegram_message_id": 4310,
+      "poll_id": "6167826148068689829",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1885",
+      "subject": "Telangana Government Schemes",
+      "publication_date": "2026-12-29T22:54:43.581786+05:30",
+      "telegram_message_id": 4311,
+      "poll_id": "6167826148068689830",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -4706,7 +4760,8 @@
       "TG1177",
       "TG1178",
       "TG1179",
-      "TG1180"
+      "TG1180",
+      "TG1181"
     ],
     "Physics": [
       "TG1288",
@@ -4737,7 +4792,8 @@
       "TG1313",
       "TG1314",
       "TG1315",
-      "TG1316"
+      "TG1316",
+      "TG1317"
     ],
     "Chemistry": [
       "TG1431",
@@ -4767,7 +4823,8 @@
       "TG1455",
       "TG1456",
       "TG1457",
-      "TG1458"
+      "TG1458",
+      "TG1459"
     ],
     "Current Affairs": [
       "TG1574",
@@ -4796,7 +4853,8 @@
       "TG1597",
       "TG1598",
       "TG1599",
-      "TG1600"
+      "TG1600",
+      "TG1601"
     ],
     "Telangana Culture": [
       "TG1717",
@@ -4822,7 +4880,8 @@
       "TG1737",
       "TG1738",
       "TG1739",
-      "TG1740"
+      "TG1740",
+      "TG1741"
     ],
     "Telangana Government Schemes": [
       "TG1859",
@@ -4850,8 +4909,9 @@
       "TG1881",
       "TG1882",
       "TG1883",
-      "TG1884"
+      "TG1884",
+      "TG1885"
     ]
   },
-  "last_updated": "2026-12-29T13:57:48.394194+05:30"
+  "last_updated": "2026-12-29T22:54:43.581786+05:30"
 }
