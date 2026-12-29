@@ -473,7 +473,15 @@
     "TG0609",
     "TG0752",
     "TG0894",
-    "TG1038"
+    "TG1038",
+    "TG0046",
+    "TG0182",
+    "TG0324",
+    "TG0467",
+    "TG0610",
+    "TG0753",
+    "TG0895",
+    "TG1039"
   ],
   "history": [
     {
@@ -4267,6 +4275,70 @@
       "telegram_message_id": 4297,
       "poll_id": "6165574348255004395",
       "publication_status": "success"
+    },
+    {
+      "question_id": "TG0046",
+      "subject": "Telangana History",
+      "publication_date": "2026-12-29T13:57:24.616622+05:30",
+      "telegram_message_id": 4298,
+      "poll_id": "6167826148068689790",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0182",
+      "subject": "Telangana Movement",
+      "publication_date": "2026-12-29T13:57:27.960571+05:30",
+      "telegram_message_id": 4299,
+      "poll_id": "6167826148068689791",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0324",
+      "subject": "Telangana Geography",
+      "publication_date": "2026-12-29T13:57:31.310720+05:30",
+      "telegram_message_id": 4300,
+      "poll_id": "6167826148068689792",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0467",
+      "subject": "Indian Polity",
+      "publication_date": "2026-12-29T13:57:34.673549+05:30",
+      "telegram_message_id": 4301,
+      "poll_id": "6167826148068689793",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0610",
+      "subject": "Indian History",
+      "publication_date": "2026-12-29T13:57:38.038118+05:30",
+      "telegram_message_id": 4302,
+      "poll_id": "6167826148068689794",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0753",
+      "subject": "Indian Geography",
+      "publication_date": "2026-12-29T13:57:41.423454+05:30",
+      "telegram_message_id": 4303,
+      "poll_id": "6167826148068689795",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG0895",
+      "subject": "Indian Economy",
+      "publication_date": "2026-12-29T13:57:44.899598+05:30",
+      "telegram_message_id": 4304,
+      "poll_id": "6167826148068689796",
+      "publication_status": "success"
+    },
+    {
+      "question_id": "TG1039",
+      "subject": "General Science",
+      "publication_date": "2026-12-29T13:57:48.394194+05:30",
+      "telegram_message_id": 4305,
+      "poll_id": "6167826148068689797",
+      "publication_status": "success"
     }
   ],
   "by_subject": {
@@ -4315,7 +4387,8 @@
       "TG0042",
       "TG0043",
       "TG0044",
-      "TG0045"
+      "TG0045",
+      "TG0046"
     ],
     "Telangana Movement": [
       "TG0144",
@@ -4355,7 +4428,8 @@
       "TG0178",
       "TG0179",
       "TG0180",
-      "TG0181"
+      "TG0181",
+      "TG0182"
     ],
     "Telangana Geography": [
       "TG0287",
@@ -4394,7 +4468,8 @@
       "TG0320",
       "TG0321",
       "TG0322",
-      "TG0323"
+      "TG0323",
+      "TG0324"
     ],
     "Indian Polity": [
       "TG0430",
@@ -4433,7 +4508,8 @@
       "TG0463",
       "TG0464",
       "TG0465",
-      "TG0466"
+      "TG0466",
+      "TG0467"
     ],
     "Indian History": [
       "TG0573",
@@ -4472,7 +4548,8 @@
       "TG0606",
       "TG0607",
       "TG0608",
-      "TG0609"
+      "TG0609",
+      "TG0610"
     ],
     "Indian Geography": [
       "TG0716",
@@ -4511,7 +4588,8 @@
       "TG0749",
       "TG0750",
       "TG0751",
-      "TG0752"
+      "TG0752",
+      "TG0753"
     ],
     "Indian Economy": [
       "TG0859",
@@ -4549,7 +4627,8 @@
       "TG0891",
       "TG0892",
       "TG0893",
-      "TG0894"
+      "TG0894",
+      "TG0895"
     ],
     "General Science": [
       "TG1002",
@@ -4588,7 +4667,8 @@
       "TG1035",
       "TG1036",
       "TG1037",
-      "TG1038"
+      "TG1038",
+      "TG1039"
     ],
     "Biology": [
       "TG1145",
@@ -4773,5 +4853,5 @@
       "TG1884"
     ]
   },
-  "last_updated": "2026-12-28T13:50:57.724749+05:30"
+  "last_updated": "2026-12-29T13:57:48.394194+05:30"
 }
